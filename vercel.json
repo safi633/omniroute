@@ -4,8 +4,8 @@
     "app": {
       "root": ".",
       "framework": "nextjs",
-      "installCommand": "npm ci",
-      "buildCommand": "npm run build"
+      "installCommand": "npm ci --include=dev",
+      "buildCommand": "cross-env OMNIROUTE_USE_TURBOPACK=0 npm run build"
     }
   },
   "rewrites": [
